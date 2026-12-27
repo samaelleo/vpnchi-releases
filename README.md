@@ -1,3 +1,10 @@
-﻿# VPNChi Releases
+# VPNChi Releases
 
-Official public releases and update metadata for VPNChi application.
+Official public releases and update metadata for **VPNChi** application.
+
+Files from the [latest release](https://github.com/samaelleo/vpnchi-releases/releases/latest):
+
+| OS | Download |
+| :--- | :--- |
+| **Android** | [![APK Universal](https://img.shields.io/badge/APK-Universal-2e7d32?logo=android&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest.apk)<br>[![APK ARMv8](https://img.shields.io/badge/APK-ARMv8-388e3c?logo=android&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-arm64-v8a.apk)<br>[![APK ARMv7](https://img.shields.io/badge/APK-ARMv7-4caf50?logo=android&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-armeabi-v7a.apk)<br>[![APK x64](https://img.shields.io/badge/APK-x64-66bb6a?logo=android&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-x86_64.apk)<br>[![APK x86](https://img.shields.io/badge/APK-x86-81c784?logo=android&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-x86.apk) |
+| **Windows** | [![Setup x64](https://img.shields.io/badge/Setup-x64-1976d2?logo=windows&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-Setup.exe)<br>[![MSI x64](https://img.shields.io/badge/MSI-x64-1565c0?logo=windows&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-Setup.msi)<br>[![Portable ZIP x64](https://img.shields.io/badge/Portable%20ZIP-x64-0288d1?logo=windows&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-windows-x64-portable.zip)<br>[![Portable EXE x64](https://img.shields.io/badge/Portable%20EXE-x64-039be5?logo=windows&logoColor=white&style=flat)](https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-portable.exe) |
