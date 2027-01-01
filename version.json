@@ -1,16 +1,38 @@
 {
-  "latestVersion": "1.4.2",
-  "versionCode": 1040200,
-  "releaseNotes": "• نسخه جدید 1.4.2 با قابلیت بررسی و دانلود خودکار آپدیت داخلی\n• بهینه‌سازی سرعت و پایداری اتصال\n• رفع باگ‌ها و ارتقای عملکرد",
+  "latestVersion": "1.4.4",
+  "versionCode": 1040400,
+  "releaseNotes": "• نسخه جدید 1.4.4 با قابلیت بررسی و دانلود خودکار آپدیت داخلی\n• بهینه‌سازی سرعت و پایداری اتصال\n• رفع باگ‌ها و ارتقای عملکرد",
   "isForceUpdate": false,
   "android": {
     "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest.apk",
-    "fileName": "VPNChi-v1.4.2.apk",
-    "size": "32 MB"
+    "fileName": "VPNChi-v1.4.4.apk",
+    "size": "148.1 MB",
+    "abis": {
+      "arm64-v8a": {
+        "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-arm64-v8a.apk",
+        "fileName": "VPNChi-v1.4.4-arm64-v8a.apk",
+        "size": "43.8 MB"
+      },
+      "armeabi-v7a": {
+        "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-armeabi-v7a.apk",
+        "fileName": "VPNChi-v1.4.4-armeabi-v7a.apk",
+        "size": "42.9 MB"
+      },
+      "x86_64": {
+        "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-x86_64.apk",
+        "fileName": "VPNChi-v1.4.4-x86_64.apk",
+        "size": "46.2 MB"
+      },
+      "x86": {
+        "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-x86.apk",
+        "fileName": "VPNChi-v1.4.4-x86.apk",
+        "size": "42.6 MB"
+      }
+    }
   },
   "windows": {
     "url": "https://github.com/samaelleo/vpnchi-releases/releases/latest/download/VPNChi-latest-Setup.exe",
-    "fileName": "VPNChi-v1.4.2-Setup.exe",
-    "size": "55 MB"
+    "fileName": "VPNChi-v1.4.4-Setup.exe",
+    "size": "127.6 MB"
   }
 }
